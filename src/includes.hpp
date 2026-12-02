@@ -1,13 +1,16 @@
 #pragma once
 
-#include <queue>
+#include <array>
 #include <mutex>
+#include <queue>
+#include <unordered_set>
+#include <vector>
 
 #include <Geode/Geode.hpp>
 
 using namespace geode::prelude;
 
-#include "timestamp.hpp"
+#include "Timestamp.hpp"
 
 enum GameAction : int {
 	p1Jump = 0,
@@ -29,10 +32,9 @@ struct Step {
 	bool endStep;
 };
 
-extern std::vector<struct PlayerButtonCommand> inputVector;
+extern std::vector<PlayerButtonCommand> inputVector;
 
 extern std::array<std::unordered_set<size_t>, 6> inputBinds;
 extern std::unordered_set<uint16_t> heldInputs;
 
 extern bool enableRightClick;
-extern bool softToggle; // true -> cbf disabled
