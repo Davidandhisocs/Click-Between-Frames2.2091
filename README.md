@@ -37,7 +37,7 @@ If on Linux, and the mod doesn't work, please try running the command <cr>sudo u
 
 Icon by alex/sincos.
 
-Android, macOS, & iOS code based off [Click on Steps by zmx](https://github.com/qimiko/click-on-steps), used with permission. \
-Android port by [mat](https://github.com/matcool), macOS & iOS ports by [Jasmine](https://github.com/hiimjasmine00).
+Android, macOS, & iOS code based off [Click on Steps by zmx](https://github.com/qimiko/click-on-steps), used with permission.
+Android port by [mat](https://github.com/matcool), macOS & iOS ports by [Jasmine](https://github.com/hiimjasmine00) and 2.2091 port by [ItzNullscape](https://github.com/Davidandhisocs)
 
 (these credits are slightly outdated since the mod just uses the vanilla game's input handling now but oh well)
