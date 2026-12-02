@@ -1,3 +1,8 @@
+# v1.5.1
+
+* Port to GD 2.2091
+* Thats pretty much it
+
 # v1.5.0
 
 * Port to GD 2.2081
