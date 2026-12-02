@@ -6,12 +6,11 @@ using TimestampType = double;
 
 #ifdef GEODE_IS_WINDOWS
 
-#include "windows.hpp"
+#include "Windows.hpp"
 
 inline TimestampType getCurrentTimestamp() {
 	LARGE_INTEGER t;
 	if (linuxNative) {
-		// used instead of QPC to make it possible to convert between Linux and Windows timestamps
 		GetSystemTimePreciseAsFileTime((FILETIME*)&t);
 	} else {
 		QueryPerformanceCounter(&t);
@@ -26,7 +25,6 @@ inline TimestampType getCurrentTimestamp() {
 inline TimestampType getCurrentTimestamp() {
 	struct timespec now;
 	clock_gettime(CLOCK_MONOTONIC, &now);
-	// time as seconds
 	return (double)now.tv_sec + ((double)now.tv_nsec / 1'000'000'000.0);
 }
 
@@ -35,8 +33,8 @@ inline TimestampType getCurrentTimestamp() {
 #include <time.h>
 
 inline TimestampType getCurrentTimestamp() {
-	// convert ns to seconds
 	return (double)clock_gettime_nsec_np(CLOCK_UPTIME_RAW) / 1'000'000'000.0;
 }
 
+#endif
 #endif
